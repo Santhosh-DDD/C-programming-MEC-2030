@@ -10,10 +10,13 @@ int main()
     {
         rev = rev * 10 + (N%10);
         N/=10;
+
     }
+
+
    // printf("%d ",rev);
    if(temp==rev)
-     printf("Palindrome");
+     printf("Palindrome"); // Palindrom Number
    else
      printf("Not a palindrome");
 }
